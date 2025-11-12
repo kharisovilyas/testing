@@ -1,0 +1,10 @@
+.
+├── build.sbt
+├── src
+│   ├── main
+│   │   └── scala
+│   │       ├── Foo.scala
+│   │       └── FooReadClosure.scala
+│   └── test
+│       └── scala
+│           └── TestFooClosure.scala
